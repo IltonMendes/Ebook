@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perca até 6kg em 40 dias – Nutrição Inteligente | Ítalo Araújo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              300: '#f5d98b',
+              400: '#e8c44a',
+              500: '#d4a017',
+              600: '#b8860b',
+              700: '#9a6e08',
+            },
+            dark: {
+              900: '#0f0a04',
+              800: '#1a1208',
+              700: '#261a0c',
+              600: '#332310',
+              500: '#4a3418',
+            },
+            olive: {
+              900: '#0d0f0a',
+              800: '#141a0e',
+              700: '#1d2614',
+              600: '#28351b',
+            },
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #12100a;
+      color: #e8dcc8;
+    }
+
+    /* Greek meander border via CSS repeating pattern */
+    .meander-divider {
+      position: relative;
+      height: 28px;
+      overflow: hidden;
+      opacity: 0.75;
+    }
+    .meander-divider::before {
+      content: '';
+      display: block;
+      height: 100%;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='28'%3E%3Cpath d='M0 14 h8 v-8 h8 v8 h4 v-14 h8 v14 h-4 v8 h-8 v-8 h-4 v8 h-8 v-8 h4z' fill='none' stroke='%23b8860b' stroke-width='1.5'/%3E%3C/svg%3E");
+      background-repeat: repeat-x;
+      background-position: center;
+    }
+
+    .meander-divider-light::before {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='28'%3E%3Cpath d='M0 14 h8 v-8 h8 v8 h4 v-14 h8 v14 h-4 v8 h-8 v-8 h-4 v8 h-8 v-8 h4z' fill='none' stroke='%23d4a017' stroke-width='1.5'/%3E%3C/svg%3E");
+    }
+
+    /* Thin gold rule lines framing the meander */
+    .meander-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 3px;
+    }
+    .meander-rule {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #b8860b 20%, #d4a017 50%, #b8860b 80%, transparent);
+    }
+
+    /* Glowing gold text */
+    .gold-glow {
+      text-shadow: 0 0 20px rgba(212, 160, 23, 0.45), 0 0 40px rgba(212, 160, 23, 0.2);
+    }
+
+    /* Card hover effect */
+    .learn-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .learn-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(212, 160, 23, 0.18);
+    }
+
+    /* Subtle background texture overlay */
+    .texture-bg {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Crect width='4' height='4' fill='%230f0a04'/%3E%3Crect width='1' height='1' fill='%231a1208' opacity='0.4'/%3E%3C/svg%3E");
+    }
+
+    /* CTA button pulse animation */
+    @keyframes goldPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(212, 160, 23, 0.55); }
+      50% { box-shadow: 0 0 0 14px rgba(212, 160, 23, 0); }
+    }
+    .cta-pulse {
+      animation: goldPulse 2.4s ease-in-out infinite;
+    }
+
+    /* Section fade-in (intersection observer added below) */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Scrollbar styling */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #12100a; }
+    ::-webkit-scrollbar-thumb { background: #b8860b; border-radius: 3px; }
+  </style>
+</head>
+
+<body class="font-sans texture-bg">
+
+  <!-- ═══════════════════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════════════════ -->
+  <header class="relative overflow-hidden bg-gradient-to-br from-dark-900 via-dark-800 to-olive-900 min-h-screen flex flex-col">
+
+    <!-- Top bar -->
+    <div class="w-full text-center py-2 text-xs tracking-widest text-gold-400 border-b border-gold-700/30 uppercase">
+      Nutrição Inteligente &nbsp;·&nbsp; Ítalo Araújo &nbsp;·&nbsp; Método Científico
+    </div>
+
+    <!-- Radial glow behind content -->
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] rounded-full"
+           style="background: radial-gradient(circle, rgba(180,130,10,0.12) 0%, transparent 70%);"></div>
+    </div>
+
+    <div class="relative z-10 flex-1 flex flex-col lg:flex-row items-center justify-center gap-12 px-6 py-20 max-w-6xl mx-auto w-full">
+
+      <!-- Left: copy -->
+      <div class="flex-1 text-center lg:text-left max-w-xl">
+
+        <!-- eyebrow -->
+        <p class="inline-block text-xs uppercase tracking-[0.25em] text-gold-400 border border-gold-700/50 px-4 py-1 rounded-full mb-6">
+          E-BOOK EXCLUSIVO · EDIÇÃO ESPECIAL
+        </p>
+
+        <h1 class="font-serif text-4xl md:text-5xl xl:text-6xl font-black leading-tight text-white gold-glow mb-6">
+          Perder peso<br />
+          <span class="text-gold-400">não precisa ser</span><br />
+          um sofrimento extremo.
+        </h1>
+
+        <p class="text-lg md:text-xl text-gray-300 leading-relaxed mb-4">
+          Com o ajuste certo de calorias e escolhas inteligentes, você vai descobrir
+          <strong class="text-gold-300">a estratégia definitiva</strong> para perder
+          <strong class="text-gold-300">até 6kg em 40 dias</strong>.
+        </p>
+
+        <p class="text-sm text-gray-400 mb-10">
+          Sem restrições extremas. Sem passar fome. Sem milagres.
+        </p>
+
+        <!-- CTA -->
+        <a href="#preco"
+           class="cta-pulse inline-block bg-gold-500 hover:bg-gold-400 text-dark-900 font-bold text-sm md:text-base uppercase tracking-widest py-5 px-8 rounded-lg transition-all duration-200 shadow-lg">
+          QUERO COMEÇAR MINHA TRANSFORMAÇÃO AGORA
+        </a>
+
+        <p class="mt-4 text-xs text-gray-500">🔒 Compra 100% segura · Acesso imediato após o pagamento</p>
+      </div>
+
+      <!-- Right: ebook cover placeholder -->
+      <div class="flex-shrink-0 w-64 md:w-72 lg:w-80">
+        <div class="relative">
+          <!-- Decorative outer ring -->
+          <div class="absolute -inset-3 rounded-2xl border border-gold-600/40 pointer-events-none"></div>
+          <div class="absolute -inset-6 rounded-3xl border border-gold-700/20 pointer-events-none"></div>
+
+          <div class="bg-gradient-to-br from-dark-600 to-dark-900 rounded-xl overflow-hidden border border-gold-600/50 shadow-2xl aspect-[3/4] flex flex-col items-center justify-center p-6 text-center">
+            <!-- Decorative top bar on cover -->
+            <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-gold-500 to-transparent"></div>
+
+            <div class="w-24 h-24 mb-4 rounded-full bg-dark-700 border border-gold-600/40 flex items-center justify-center">
+              <!-- SVG silhouette placeholder -->
+              <svg viewBox="0 0 80 80" class="w-20 h-20 opacity-60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="40" cy="22" rx="10" ry="12" fill="#b8860b" opacity="0.6"/>
+                <path d="M20 70 C20 48 28 38 40 36 C52 38 60 48 60 70Z" fill="#b8860b" opacity="0.5"/>
+                <path d="M14 60 C10 52 16 42 24 40 L28 50Z" fill="#9a6e08" opacity="0.5"/>
+                <path d="M66 60 C70 52 64 42 56 40 L52 50Z" fill="#9a6e08" opacity="0.5"/>
+              </svg>
+            </div>
+
+            <p class="text-[10px] uppercase tracking-widest text-gold-500 mb-2">E-BOOK</p>
+            <p class="font-serif text-gold-300 text-lg font-bold leading-tight mb-1">
+              Perca até 6kg<br />em 40 dias
+            </p>
+            <p class="text-xs text-gold-500/80 tracking-wider">NUTRIÇÃO INTELIGENTE</p>
+            <div class="mt-4 w-16 h-px bg-gold-600/60"></div>
+            <p class="mt-3 text-xs text-gray-400">Ítalo Araújo</p>
+            <p class="text-[10px] text-gray-600">Nutricionista Esportivo</p>
+
+            <p class="absolute bottom-3 text-[9px] text-gray-600 italic">[Imagem: Capa com estátua de homem musculoso e mulher, tons de bronze]</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom meander -->
+    <div class="w-full px-0 pb-0">
+      <div class="meander-wrapper">
+        <div class="meander-rule"></div>
+        <div class="meander-divider meander-divider-light"></div>
+        <div class="meander-rule"></div>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       PARA QUEM É ESTE EBOOK?
+  ═══════════════════════════════════════════════════════ -->
+  <section class="py-20 px-6 bg-dark-800 fade-in">
+    <div class="max-w-4xl mx-auto text-center">
+
+      <p class="text-xs uppercase tracking-[0.25em] text-gold-500 mb-4">Para quem é este eBook?</p>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold text-white gold-glow mb-8">
+        O problema nunca foi <span class="text-gold-400">você</span>.
+      </h2>
+
+      <blockquote class="text-xl md:text-2xl text-gray-300 leading-relaxed border-l-4 border-gold-600 pl-6 text-left mx-auto max-w-3xl italic">
+        "Se você já tentou emagrecer e sentiu que precisava passar fome para ver resultado,
+        saiba de uma coisa: <strong class="text-gold-300 not-italic">o problema não era você, era a estratégia.</strong>"
+      </blockquote>
+
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="bg-dark-700 border border-gold-700/30 rounded-xl p-6 text-left">
+          <div class="text-3xl mb-3">🎯</div>
+          <h3 class="font-serif text-gold-300 font-bold mb-2">Quem já tentou de tudo</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Dietas da moda, corte radical de carboidratos, jejum extremo — e ainda não conseguiu manter o resultado.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="bg-dark-700 border border-gold-700/30 rounded-xl p-6 text-left">
+          <div class="text-3xl mb-3">⚡</div>
+          <h3 class="font-serif text-gold-300 font-bold mb-2">Quem busca consistência</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Pessoas que querem um método que funcione no dia a dia real — com trabalho, família e rotina corrida.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="bg-dark-700 border border-gold-700/30 rounded-xl p-6 text-left">
+          <div class="text-3xl mb-3">🧠</div>
+          <h3 class="font-serif text-gold-300 font-bold mb-2">Quem quer entender o porquê</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Quem cansa de seguir regras cegas e prefere entender a ciência por trás do emagrecimento para tomar controle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meander divider -->
+  <div class="meander-wrapper bg-dark-800">
+    <div class="meander-rule"></div>
+    <div class="meander-divider"></div>
+    <div class="meander-rule"></div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       O QUE VOCÊ VAI APRENDER
+  ═══════════════════════════════════════════════════════ -->
+  <section class="py-20 px-6 bg-gradient-to-b from-dark-800 to-dark-900 fade-in">
+    <div class="max-w-5xl mx-auto">
+
+      <div class="text-center mb-14">
+        <p class="text-xs uppercase tracking-[0.25em] text-gold-500 mb-4">Conteúdo do eBook</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-white gold-glow">
+          O que você vai <span class="text-gold-400">aprender</span>
+        </h2>
+        <p class="mt-4 text-gray-400 max-w-xl mx-auto">Cada capítulo foi construído com base em ciência aplicada e anos de prática com atletas e pacientes reais.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Card 1 -->
+        <div class="learn-card bg-dark-700 border border-gold-700/25 rounded-xl p-7 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-16 h-16 bg-gold-600/10 rounded-bl-full"></div>
+          <div class="text-gold-500 text-4xl font-black font-serif mb-4 opacity-30 absolute top-4 right-5">01</div>
+          <div class="text-2xl mb-3">🔥</div>
+          <h3 class="font-serif text-gold-300 text-lg font-bold mb-3">O Segredo do Déficit Calórico</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Entenda como criar um déficit eficiente sem comprometer sua saúde, energia ou massa muscular. A base científica que ninguém explica direito.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="learn-card bg-dark-700 border border-gold-700/25 rounded-xl p-7 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-16 h-16 bg-gold-600/10 rounded-bl-full"></div>
+          <div class="text-gold-500 text-4xl font-black font-serif mb-4 opacity-30 absolute top-4 right-5">02</div>
+          <div class="text-2xl mb-3">🍽️</div>
+          <h3 class="font-serif text-gold-300 text-lg font-bold mb-3">O Prato Perfeito</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Guia prático para montar cada refeição com equilíbrio real: <strong class="text-gold-400">50% Salada · 25% Carboidratos · 25% Proteínas</strong>. Simples, visual e aplicável hoje.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="learn-card bg-dark-700 border border-gold-700/25 rounded-xl p-7 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-16 h-16 bg-gold-600/10 rounded-bl-full"></div>
+          <div class="text-gold-500 text-4xl font-black font-serif mb-4 opacity-30 absolute top-4 right-5">03</div>
+          <div class="text-2xl mb-3">⚖️</div>
+          <h3 class="font-serif text-gold-300 text-lg font-bold mb-3">A Importância da Balança</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Por que as balanças de precisão são suas melhores aliadas — e como usá-las para ter dados reais e confiáveis sobre seu progresso.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="learn-card bg-dark-700 border border-gold-700/25 rounded-xl p-7 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-16 h-16 bg-gold-600/10 rounded-bl-full"></div>
+          <div class="text-gold-500 text-4xl font-black font-serif mb-4 opacity-30 absolute top-4 right-5">04</div>
+          <div class="text-2xl mb-3">🥦</div>
+          <h3 class="font-serif text-gold-300 text-lg font-bold mb-3">Saúde Intestinal & Fibras</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Descubra como um intestino saudável acelera o emagrecimento e como as fibras certas reduzem a fome, o inchaço e inflamações.</p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="learn-card bg-dark-700 border border-gold-700/25 rounded-xl p-7 relative overflow-hidden md:col-span-2 lg:col-span-1">
+          <div class="absolute top-0 right-0 w-16 h-16 bg-gold-600/10 rounded-bl-full"></div>
+          <div class="text-gold-500 text-4xl font-black font-serif mb-4 opacity-30 absolute top-4 right-5">05</div>
+          <div class="text-2xl mb-3">🧘</div>
+          <h3 class="font-serif text-gold-300 text-lg font-bold mb-3">Mentalidade & Gatilhos Emocionais</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Técnicas práticas para driblar a ansiedade, o tédio e os gatilhos emocionais que sabotam qualquer plano alimentar — sem culpa.</p>
+        </div>
+
+        <!-- Bonus teaser card -->
+        <div class="learn-card bg-gradient-to-br from-gold-700/20 to-gold-600/5 border border-gold-500/40 rounded-xl p-7 relative overflow-hidden flex flex-col justify-center items-center text-center">
+          <div class="text-3xl mb-3">🎁</div>
+          <h3 class="font-serif text-gold-300 text-lg font-bold mb-2">+ Bônus Exclusivo</h3>
+          <p class="text-sm text-gray-400">Checklist da Semana para organizar sua rotina e manter a consistência.</p>
+          <span class="mt-4 text-xs uppercase tracking-widest text-gold-500 border border-gold-600/50 px-3 py-1 rounded-full">Ver abaixo ↓</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Meander divider -->
+  <div class="meander-wrapper bg-dark-900">
+    <div class="meander-rule"></div>
+    <div class="meander-divider"></div>
+    <div class="meander-rule"></div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       PROVA SOCIAL — RESULTADOS
+  ═══════════════════════════════════════════════════════ -->
+  <section class="py-20 px-6 bg-dark-900 fade-in">
+    <div class="max-w-5xl mx-auto">
+
+      <div class="text-center mb-14">
+        <p class="text-xs uppercase tracking-[0.25em] text-gold-500 mb-4">Resultados Reais</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-white gold-glow">
+          Vidas que <span class="text-gold-400">transformaram</span>
+        </h2>
+        <p class="mt-4 text-gray-400 max-w-xl mx-auto">Cada história abaixo é de uma pessoa real que aplicou o método e viu os números mudarem — e mais do que isso, sentiu a diferença.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-start">
+
+        <!-- Relato 1 -->
+        <div class="bg-dark-700 border border-gold-700/20 rounded-xl overflow-hidden hover:border-gold-500/50 hover:shadow-[0_0_20px_rgba(212,160,23,0.15)] transition-all duration-300 shadow-lg group flex flex-col">
+          <div class="relative aspect-[4/5] overflow-hidden bg-dark-900 border-b border-gold-700/20">
+            <img src="WhatsApp%20Image%202026-06-09%20at%2014.49.15.jpeg" alt="Relato de Aluno no WhatsApp" class="w-full h-full object-cover object-top group-hover:scale-[1.05] transition-transform duration-500" loading="lazy" />
+          </div>
+          <div class="p-4 bg-gradient-to-b from-dark-800 to-dark-700 flex-1">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-gold-400 text-sm tracking-widest">★★★★★</span>
+              <span class="text-[10px] uppercase tracking-widest text-gold-500/70 border border-gold-600/30 px-2 py-0.5 rounded-full">Verificado</span>
+            </div>
+            <p class="text-xs text-gray-400 italic">"Resultado incrível..."</p>
+          </div>
+        </div>
+
+        <!-- Relato 2 -->
+        <div class="bg-dark-700 border border-gold-700/20 rounded-xl overflow-hidden hover:border-gold-500/50 hover:shadow-[0_0_20px_rgba(212,160,23,0.15)] transition-all duration-300 shadow-lg group flex flex-col">
+          <div class="relative aspect-[4/5] overflow-hidden bg-dark-900 border-b border-gold-700/20">
+            <img src="WhatsApp%20Image%202026-06-09%20at%2014.49.15%20(1).jpeg" alt="Relato de Aluno no WhatsApp" class="w-full h-full object-cover object-top group-hover:scale-[1.05] transition-transform duration-500" loading="lazy" />
+          </div>
+          <div class="p-4 bg-gradient-to-b from-dark-800 to-dark-700 flex-1">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-gold-400 text-sm tracking-widest">★★★★★</span>
+              <span class="text-[10px] uppercase tracking-widest text-gold-500/70 border border-gold-600/30 px-2 py-0.5 rounded-full">Verificado</span>
+            </div>
+            <p class="text-xs text-gray-400 italic">"Muito focado!"</p>
+          </div>
+        </div>
+
+        <!-- Relato 3 -->
+        <div class="bg-dark-700 border border-gold-700/20 rounded-xl overflow-hidden hover:border-gold-500/50 hover:shadow-[0_0_20px_rgba(212,160,23,0.15)] transition-all duration-300 shadow-lg group flex flex-col">
+          <div class="relative aspect-[4/5] overflow-hidden bg-dark-900 border-b border-gold-700/20">
+            <img src="WhatsApp%20Image%202026-06-09%20at%2014.49.15%20(2).jpeg" alt="Relato de Aluno no WhatsApp" class="w-full h-full object-cover object-top group-hover:scale-[1.05] transition-transform duration-500" loading="lazy" />
+          </div>
+          <div class="p-4 bg-gradient-to-b from-dark-800 to-dark-700 flex-1">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-gold-400 text-sm tracking-widest">★★★★★</span>
+              <span class="text-[10px] uppercase tracking-widest text-gold-500/70 border border-gold-600/30 px-2 py-0.5 rounded-full">Verificado</span>
+            </div>
+            <p class="text-xs text-gray-400 italic">"Transformação real!"</p>
+          </div>
+        </div>
+
+        <!-- Relato 4 -->
+        <div class="bg-dark-700 border border-gold-700/20 rounded-xl overflow-hidden hover:border-gold-500/50 hover:shadow-[0_0_20px_rgba(212,160,23,0.15)] transition-all duration-300 shadow-lg group flex flex-col">
+          <div class="relative aspect-[4/5] overflow-hidden bg-dark-900 border-b border-gold-700/20">
+            <img src="WhatsApp%20Image%202026-06-09%20at%2014.49.15%20(3).jpeg" alt="Relato de Aluno no WhatsApp" class="w-full h-full object-cover object-top group-hover:scale-[1.05] transition-transform duration-500" loading="lazy" />
+          </div>
+          <div class="p-4 bg-gradient-to-b from-dark-800 to-dark-700 flex-1">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-gold-400 text-sm tracking-widest">★★★★★</span>
+              <span class="text-[10px] uppercase tracking-widest text-gold-500/70 border border-gold-600/30 px-2 py-0.5 rounded-full">Verificado</span>
+            </div>
+            <p class="text-xs text-gray-400 italic">"A melhor escolha..."</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Star rating / social proof bar -->
+      <div class="mt-12 flex flex-col sm:flex-row items-center justify-center gap-8 py-6 border-y border-gold-700/20">
+        <div class="text-center">
+          <p class="text-4xl font-black font-serif text-gold-400">500+</p>
+          <p class="text-xs text-gray-500 uppercase tracking-wider mt-1">Pacientes pelo mundo</p>
+        </div>
+        <div class="hidden sm:block w-px h-12 bg-gold-700/30"></div>
+        <div class="text-center">
+          <p class="text-4xl font-black font-serif text-gold-400">98%</p>
+          <p class="text-xs text-gray-500 uppercase tracking-wider mt-1">Satisfação verificada</p>
+        </div>
+        <div class="hidden sm:block w-px h-12 bg-gold-700/30"></div>
+        <div class="text-center">
+          <p class="text-gold-400 text-2xl tracking-tight">★★★★★</p>
+          <p class="text-xs text-gray-500 uppercase tracking-wider mt-1">Avaliação média</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meander divider -->
+  <div class="meander-wrapper bg-dark-900">
+    <div class="meander-rule"></div>
+    <div class="meander-divider"></div>
+    <div class="meander-rule"></div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       BÔNUS EXCLUSIVO
+  ═══════════════════════════════════════════════════════ -->
+  <section class="py-20 px-6 bg-gradient-to-b from-dark-900 to-dark-800 fade-in">
+    <div class="max-w-3xl mx-auto">
+
+      <div class="text-center mb-10">
+        <p class="text-xs uppercase tracking-[0.25em] text-gold-500 mb-4">Apenas para quem comprar hoje</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-white gold-glow">
+          Bônus <span class="text-gold-400">Exclusivo</span>
+        </h2>
+      </div>
+
+      <!-- Bonus box -->
+      <div class="relative bg-gradient-to-br from-dark-700 to-dark-800 border-2 border-gold-600/60 rounded-2xl p-8 overflow-hidden shadow-2xl">
+        <!-- Corner decorations -->
+        <div class="absolute top-0 left-0 w-12 h-12 border-t-2 border-l-2 border-gold-500 rounded-tl-2xl pointer-events-none"></div>
+        <div class="absolute top-0 right-0 w-12 h-12 border-t-2 border-r-2 border-gold-500 rounded-tr-2xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-12 h-12 border-b-2 border-l-2 border-gold-500 rounded-bl-2xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-12 h-12 border-b-2 border-r-2 border-gold-500 rounded-br-2xl pointer-events-none"></div>
+
+        <!-- Glow -->
+        <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(ellipse at 50% 0%, rgba(180,130,10,0.12) 0%, transparent 70%);"></div>
+
+        <div class="relative z-10 text-center">
+          <span class="inline-block bg-gold-600/20 border border-gold-500/50 text-gold-300 text-xs uppercase tracking-widest px-4 py-1 rounded-full mb-5">
+            🎁 BÔNUS — VALOR R$ 47,00
+          </span>
+          <h3 class="font-serif text-2xl md:text-3xl font-bold text-gold-300 mb-2">Checklist da Semana</h3>
+          <p class="text-gray-400 mb-8 max-w-lg mx-auto">Um guia prático de ações semanais para manter sua consistência e organizar sua rotina sem esforço.</p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-left">
+            <div class="flex items-start gap-3 bg-dark-700/60 rounded-lg p-4 border border-gold-700/20">
+              <span class="text-gold-400 text-lg mt-0.5">✓</span>
+              <div>
+                <p class="text-sm font-semibold text-gray-200">Preparação de Marmitas</p>
+                <p class="text-xs text-gray-500 mt-1">Planeje e prepare suas refeições da semana inteira em 2 horas.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 bg-dark-700/60 rounded-lg p-4 border border-gold-700/20">
+              <span class="text-gold-400 text-lg mt-0.5">✓</span>
+              <div>
+                <p class="text-sm font-semibold text-gray-200">Alarmes Estratégicos</p>
+                <p class="text-xs text-gray-500 mt-1">Configure alertas para refeições, água e movimento ao longo do dia.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 bg-dark-700/60 rounded-lg p-4 border border-gold-700/20">
+              <span class="text-gold-400 text-lg mt-0.5">✓</span>
+              <div>
+                <p class="text-sm font-semibold text-gray-200">Planejamento de Mercado</p>
+                <p class="text-xs text-gray-500 mt-1">Lista de compras otimizada para evitar desperdício e gastos desnecessários.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 bg-dark-700/60 rounded-lg p-4 border border-gold-700/20">
+              <span class="text-gold-400 text-lg mt-0.5">✓</span>
+              <div>
+                <p class="text-sm font-semibold text-gray-200">Revisão Semanal</p>
+                <p class="text-xs text-gray-500 mt-1">Checklist de progresso para identificar o que ajustar a cada semana.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meander divider -->
+  <div class="meander-wrapper bg-dark-800">
+    <div class="meander-rule"></div>
+    <div class="meander-divider"></div>
+    <div class="meander-rule"></div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       SOBRE O AUTOR
+  ═══════════════════════════════════════════════════════ -->
+  <section class="py-20 px-6 bg-dark-800 fade-in">
+    <div class="max-w-5xl mx-auto">
+
+      <div class="text-center mb-14">
+        <p class="text-xs uppercase tracking-[0.25em] text-gold-500 mb-4">Conheça quem criou</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-white gold-glow">
+          Quem é <span class="text-gold-400">Ítalo Araújo?</span>
+        </h2>
+      </div>
+
+      <div class="flex flex-col lg:flex-row gap-12 items-center">
+
+        <!-- Author photo placeholder (split: suit / athlete) -->
+        <div class="flex-shrink-0 w-full max-w-xs mx-auto lg:mx-0">
+          <div class="relative rounded-2xl overflow-hidden border border-gold-600/40 shadow-2xl">
+            <div class="flex">
+              <div class="flex-1 relative aspect-[3/4] overflow-hidden border-r border-gold-700/20 group">
+                <img src="foto_italo_profissional.jpeg" alt="Ítalo Araújo Profissional" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <div class="absolute inset-0 bg-gradient-to-t from-dark-900/60 to-transparent opacity-50 group-hover:opacity-10 transition-opacity duration-300"></div>
+              </div>
+              <div class="flex-1 relative aspect-[3/4] overflow-hidden group">
+                <img src="foto_italo_atleta.jpeg" alt="Ítalo Araújo Atleta" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <div class="absolute inset-0 bg-gradient-to-t from-dark-900/60 to-transparent opacity-50 group-hover:opacity-10 transition-opacity duration-300"></div>
+              </div>
+            </div>
+            <!-- Caption bar -->
+            <div class="bg-dark-900/90 border-t border-gold-700/20 px-4 py-2 flex justify-around">
+              <span class="text-[10px] text-gold-600 uppercase tracking-widest">Profissional</span>
+              <span class="text-[10px] text-gold-700/40">|</span>
+              <span class="text-[10px] text-gold-600 uppercase tracking-widest">Atleta</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Author copy -->
+        <div class="flex-1">
+          <p class="text-gray-300 text-lg leading-relaxed mb-6">
+            Nutricionista esportivo e atleta de fisiculturismo, Ítalo Araújo construiu sua carreira na interseção entre ciência e performance.
+            Com a experiência de preparar atletas de elite — do MMA ao triatlo — e
+            <strong class="text-gold-300">mais de 500 pacientes ao redor do mundo</strong>, ele prova que a chave do sucesso
+            não são dietas mirabolantes, mas <strong class="text-gold-300">estratégias sustentáveis</strong>.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-gold-600/20 border border-gold-600/40 flex items-center justify-center flex-shrink-0">
+                <span class="text-gold-400 text-sm">✓</span>
+              </div>
+              <p class="text-sm text-gray-400">Nutricionista esportivo certificado</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-gold-600/20 border border-gold-600/40 flex items-center justify-center flex-shrink-0">
+                <span class="text-gold-400 text-sm">✓</span>
+              </div>
+              <p class="text-sm text-gray-400">Atleta profissional de fisiculturismo</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-gold-600/20 border border-gold-600/40 flex items-center justify-center flex-shrink-0">
+                <span class="text-gold-400 text-sm">✓</span>
+              </div>
+              <p class="text-sm text-gray-400">Preparador de atletas de elite MMA/Triatlo</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-gold-600/20 border border-gold-600/40 flex items-center justify-center flex-shrink-0">
+                <span class="text-gold-400 text-sm">✓</span>
+              </div>
+              <p class="text-sm text-gray-400">+500 pacientes em múltiplos países</p>
+            </div>
+          </div>
+
+          <blockquote class="border-l-4 border-gold-600 pl-5 italic text-gray-400 text-sm leading-relaxed">
+            "Minha missão é traduzir ciência complexa em ações simples que qualquer pessoa consiga aplicar — e manter — na vida real."
+            <br /><cite class="mt-2 block not-italic text-xs text-gold-600">— Ítalo Araújo</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meander divider -->
+  <div class="meander-wrapper bg-dark-800">
+    <div class="meander-rule"></div>
+    <div class="meander-divider"></div>
+    <div class="meander-rule"></div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       PREÇO E CTA FINAL
+  ═══════════════════════════════════════════════════════ -->
+  <section id="preco" class="py-20 px-6 bg-gradient-to-b from-dark-800 to-dark-900 fade-in">
+    <div class="max-w-2xl mx-auto text-center">
+
+      <p class="text-xs uppercase tracking-[0.25em] text-gold-500 mb-4">Investimento</p>
+      <h2 class="font-serif text-3xl md:text-4xl font-bold text-white gold-glow mb-4">
+        Comece sua <span class="text-gold-400">transformação</span> hoje
+      </h2>
+      <p class="text-gray-400 mb-12">Tudo que você precisa, em um único lugar, pelo menor preço possível.</p>
+
+      <!-- Price card -->
+      <div class="relative bg-gradient-to-br from-dark-700 to-dark-800 border-2 border-gold-600/50 rounded-2xl p-8 md:p-10 shadow-2xl overflow-hidden">
+        <!-- Top glow -->
+        <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(ellipse at 50% -20%, rgba(180,130,10,0.2) 0%, transparent 60%);"></div>
+
+        <!-- Corner accents -->
+        <div class="absolute top-0 left-0 w-10 h-10 border-t-2 border-l-2 border-gold-500 rounded-tl-2xl pointer-events-none"></div>
+        <div class="absolute top-0 right-0 w-10 h-10 border-t-2 border-r-2 border-gold-500 rounded-tr-2xl pointer-events-none"></div>
+
+        <div class="relative z-10">
+
+          <!-- What's included -->
+          <div class="mb-8 text-left space-y-3">
+            <div class="flex items-center gap-3">
+              <span class="text-gold-400">✓</span>
+              <span class="text-sm text-gray-300">eBook completo: <strong class="text-white">Perca até 6kg em 40 dias</strong></span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-gold-400">✓</span>
+              <span class="text-sm text-gray-300">Guia do Prato Perfeito (visual e prático)</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-gold-400">✓</span>
+              <span class="text-sm text-gray-300">Capítulo de Mentalidade e gatilhos emocionais</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="text-gold-400">✓</span>
+              <span class="text-sm text-gold-300 font-semibold">🎁 BÔNUS: Checklist da Semana (R$ 47,00)</span>
+            </div>
+          </div>
+
+          <div class="border-t border-gold-700/20 pt-8 mb-8">
+            <p class="text-sm text-gray-500 line-through mb-1">De R$ XX,XX</p>
+            <p class="font-serif text-6xl font-black text-gold-400 gold-glow">
+              R$ <span class="text-5xl">XX</span>,<span class="text-4xl">XX</span>
+            </p>
+            <p class="text-xs text-gray-500 mt-2">Pagamento único · Acesso imediato · Sem mensalidade</p>
+          </div>
+
+          <!-- Guarantee -->
+          <div class="bg-dark-600/60 border border-gold-700/20 rounded-xl p-5 mb-8 flex gap-4 items-center text-left">
+            <span class="text-4xl flex-shrink-0">🛡️</span>
+            <div>
+              <p class="text-sm font-semibold text-white mb-1">Garantia de 7 dias</p>
+              <p class="text-xs text-gray-400 leading-relaxed">Se por qualquer motivo você não ficar satisfeito, devolvemos 100% do seu investimento. Sem burocracia, sem perguntas.</p>
+            </div>
+          </div>
+
+          <!-- CTA -->
+          <a href="#"
+             class="cta-pulse block w-full bg-gold-500 hover:bg-gold-400 text-dark-900 font-bold text-sm md:text-base uppercase tracking-widest py-5 px-8 rounded-xl transition-all duration-200 shadow-lg text-center">
+            QUERO COMEÇAR MINHA TRANSFORMAÇÃO AGORA
+          </a>
+
+          <div class="mt-4 flex items-center justify-center gap-4 text-xs text-gray-600">
+            <span>🔒 Pagamento Seguro</span>
+            <span>·</span>
+            <span>💳 Cartão ou Pix</span>
+            <span>·</span>
+            <span>📱 Acesso Imediato</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Closing quote -->
+      <div class="mt-16 max-w-xl mx-auto">
+        <div class="meander-wrapper mb-8">
+          <div class="meander-rule"></div>
+          <div class="meander-divider"></div>
+          <div class="meander-rule"></div>
+        </div>
+        <blockquote class="font-serif text-xl md:text-2xl italic text-gray-300 leading-relaxed">
+          "O talento ganha jogos, mas o trabalho em equipe e a inteligência vencem campeonatos."
+        </blockquote>
+        <cite class="block mt-3 text-sm text-gold-600 not-italic font-semibold tracking-wide">— Michael Jordan</cite>
+        <p class="mt-6 text-gray-400 text-sm leading-relaxed">
+          Sua mente e seu corpo são a equipe. <strong class="text-gold-300">Vamos juntos nessa virada de chave!</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final meander -->
+  <div class="meander-wrapper bg-dark-900">
+    <div class="meander-rule"></div>
+    <div class="meander-divider"></div>
+    <div class="meander-rule"></div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════════ -->
+  <footer class="bg-dark-900 border-t border-gold-700/20 py-10 px-6">
+    <div class="max-w-5xl mx-auto">
+
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+
+        <!-- Brand -->
+        <div class="text-center md:text-left">
+          <p class="font-serif text-gold-500 text-lg font-bold">Ítalo Araújo</p>
+          <p class="text-xs text-gray-600 mt-1">Nutrição Inteligente · Resultados Reais</p>
+        </div>
+
+        <!-- Links -->
+        <nav class="flex flex-wrap justify-center gap-6 text-xs text-gray-500">
+          <a href="#" class="hover:text-gold-400 transition-colors">Política de Privacidade</a>
+          <a href="#" class="hover:text-gold-400 transition-colors">Termos de Uso</a>
+          <a href="#" class="hover:text-gold-400 transition-colors">Política de Reembolso</a>
+          <a href="mailto:contato@italoaraujo.com" class="hover:text-gold-400 transition-colors">Contato</a>
+        </nav>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-gold-700/10 text-center text-xs text-gray-700">
+        <p>© 2024 Ítalo Araújo — Todos os direitos reservados.</p>
+        <p class="mt-2 max-w-lg mx-auto leading-relaxed">
+          Este produto não se destina a diagnosticar, tratar, curar ou prevenir qualquer doença.
+          Consulte sempre um profissional de saúde antes de iniciar qualquer programa alimentar.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════
+       INTERSECTION OBSERVER — FADE-IN ANIMATIONS
+  ═══════════════════════════════════════════════════════ -->
+  <script>
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
